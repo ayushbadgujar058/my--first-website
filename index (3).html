@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SkillBridge | Learn Nearby. Practise Safely. Grow Independently.</title>
+<meta name="description" content="Free community digital literacy lessons in Marathi, Hindi and English.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=DM+Sans:wght@400;500;700&display=swap">
+<style>:root{--navy:#6F4A32;--navy2:#8B5E3C;--green:#E0B27A;--gd:#94603B;--bg:#F6EEE0;--card:#FFFBF3;--ink:#3B2A1E;--mute:#7C6552;--line:#E3D3BC;--bad:#D6455D;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+
+
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Fraunces","DM Sans",sans-serif;line-height:1.02;margin:0;letter-spacing:-.03em}
+button,input,select{font:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.w{width:min(1060px,calc(100% - 36px));margin:0 auto}
+.top{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff}
+.bar{display:flex;align-items:center;gap:18px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font:800 18px "Fraunces",sans-serif;letter-spacing:.06em;color:#fff;text-decoration:none;margin-right:auto}
+.top nav a{color:#F6D9C4;text-decoration:none;font-weight:700;font-size:14px;margin-left:18px}
+.top select{background:var(--navy2);color:#fff;border:1px solid #C9AE8A;border-radius:10px;padding:8px 10px}
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;padding:64px 0 0}
+.kick{color:var(--green);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin:0 0 18px}
+.hero h1{font-size:clamp(44px,9vw,104px);font-weight:800;max-width:900px}
+.hero h1 span{display:block}.hero h1 .g{color:var(--green)}
+.lede{max-width:520px;color:#F0D3C0;font-size:18px;margin:24px 0}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--green);color:#2B1A10;font-weight:800;padding:15px 26px;border-radius:999px;text-decoration:none;border:0}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #ffffff55}
+.span{display:block;width:100%;height:150px;margin-top:20px}
+.ticker{background:var(--green);color:#2B1A10;overflow:hidden;white-space:nowrap;font:800 15px "Fraunces",sans-serif;text-transform:uppercase;letter-spacing:.08em}
+.ticker div{display:inline-block;padding:12px 0;animation:tk 28s linear infinite}
+.ticker span{margin:0 22px}.ticker span:after{content:"✦";margin-left:44px}
+@keyframes tk{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker div{animation:none}}
+.sec{padding:76px 0}
+.lab{color:var(--gd);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin:0 0 10px}
+h2{font-size:clamp(32px,5vw,52px);font-weight:800;max-width:640px;color:var(--ink)}
+.sub{color:var(--mute);margin:12px 0 34px;max-width:520px}
+.lt{color:#fff!important}.lab.lt{color:var(--green)!important}.sub.lt{color:#EBC9B8!important}
+.road{list-style:none;margin:0;padding:0 0 0 30px;border-left:4px dashed var(--green);max-width:760px}
+.road li{position:relative;margin-bottom:22px}
+.road li:before{content:attr(data-n);position:absolute;left:-55px;top:12px;width:46px;height:46px;border-radius:50%;background:var(--navy);color:var(--green);font:800 20px "Fraunces",sans-serif;display:grid;place-items:center;border:4px solid var(--bg)}
+.road li.fin:before{background:var(--green);color:#2B1A10;content:"✓"}
+.stop{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center}
+.stop .e{font-size:40px}.stop h3{font-size:22px}.stop p{margin:4px 0 8px;color:var(--mute);font-size:14px}
+.pbar,.meter{height:8px;border-radius:9px;background:var(--line);overflow:hidden}.pbar i,.meter i{display:block;height:100%;background:var(--gd);width:0;transition:width .4s}
+.go{background:var(--navy);color:#fff;border:0;border-radius:999px;padding:12px 20px;font-weight:800}
+.safe{background:var(--navy);color:#fff;position:relative}
+.safe:before{content:"";position:absolute;left:0;right:0;top:0;height:12px;background:repeating-linear-gradient(-45deg,var(--green) 0 14px,var(--navy) 14px 28px)}
+.tabs{display:flex;gap:8px;margin-bottom:16px}
+.tabs button{background:#8B5E3C;color:#F6D9C4;border:0;border-radius:999px;padding:11px 20px;font-weight:700}
+.tabs button.on{background:var(--green);color:#2B1A10}
+.panel{background:var(--card);color:var(--ink);border-radius:24px;padding:22px;max-width:640px}
+.mail{display:flex;gap:12px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);color:var(--ink);padding:13px 0}
+.av{width:40px;height:40px;border-radius:50%;background:var(--navy2);color:#fff;display:grid;place-items:center;font-weight:800;flex:none}
+.note{background:#FFF1C7;color:#5A4300;border-radius:12px;padding:11px 13px;font-weight:700;font-size:14px;margin:12px 0}
+.note.ok{background:#F0DEC4;color:#5E3A1E}
+label{display:block;font-weight:700;font-size:13px}
+input,.panel select{width:100%;padding:13px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);margin:5px 0 12px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.btn2{background:var(--green);color:#2B1A10;border:0;border-radius:999px;padding:13px 22px;font-weight:800}.btn2.o{background:transparent;border:2px solid var(--line);color:var(--ink)}
+.pass{background:linear-gradient(150deg,var(--navy),var(--navy2));color:#fff;border-radius:28px;padding:26px;max-width:760px}
+.ph{display:flex;justify-content:space-between;gap:16px;align-items:end;flex-wrap:wrap}
+.ph small{color:var(--green);font-weight:800;letter-spacing:.14em}
+.ph label{color:#EBC9B8;margin-top:8px}.ph input{background:#ffffff14;border:2px solid #ffffff30;color:#fff;font:800 22px "Fraunces",sans-serif;margin:4px 0 0;max-width:280px}
+.big{text-align:right}.big b{font:800 54px "Fraunces",sans-serif;color:var(--green);display:block;line-height:1}.big span{font-size:13px;color:#EBC9B8}
+.meter{background:#ffffff25;margin:18px 0}.meter i{background:var(--green)}
+.stamps{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:12px}
+.stamp{border:2px dashed #ffffff40;border-radius:18px;padding:14px 6px;text-align:center;font-size:12px;font-weight:700;opacity:.5}
+.stamp span{display:block;font-size:34px;filter:grayscale(1)}
+.stamp.on{opacity:1;border:2px solid var(--green);color:var(--green);transform:rotate(-3deg)}.stamp.on span{filter:none}
+.mini{font-size:20px;margin:28px 0 10px}.done{list-style:none;margin:0;padding:0;max-width:760px}
+.done li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 14px;margin-bottom:8px;font-weight:700}.done li small{color:var(--mute);font-weight:400}
+footer{background:var(--navy);color:#EBC9B8;padding:26px 0 34px;font-size:14px}footer .w{display:flex;gap:14px;justify-content:space-between;flex-wrap:wrap;align-items:center}footer b{color:#fff;letter-spacing:.06em}
+.link{background:none;border:0;color:var(--green);text-decoration:underline}
+.sheet{position:fixed;inset:0;background:#2A1D12cc;z-index:50;display:flex;align-items:flex-end;justify-content:center}
+.sheet[hidden],.toast[hidden]{display:none}
+.card{background:var(--card);color:var(--ink);width:min(680px,100%);max-height:92vh;overflow-y:auto;border-radius:28px 28px 0 0;padding:26px 22px calc(26px + env(safe-area-inset-bottom,0px));position:relative}
+.x{position:absolute;right:16px;top:16px;width:38px;height:38px;border-radius:50%;border:0;background:var(--line);color:var(--ink)}
+.ill{font-size:68px;background:#F0DEC4;border-radius:22px;text-align:center;padding:16px;margin:14px 0}
+.step{display:flex;gap:12px;margin-bottom:12px}.step b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--navy);color:var(--green);display:grid;place-items:center;font-size:14px}
+.opt{display:block;width:100%;text-align:left;padding:14px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font-weight:700;margin-bottom:10px}
+.opt.ok{border-color:var(--gd);background:#F0DEC4;color:#4A2F1A}.opt.no{border-color:var(--bad);background:#FCE6EA;color:#5A1424}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;z-index:90;font-size:14px}
+@media(max-width:620px){.top nav{display:none}.stop{grid-template-columns:auto 1fr}.stop .go{grid-column:1/-1}.road{padding-left:26px}.road li:before{left:-51px}.sec{padding:56px 0}}
+@media(min-width:700px){.sheet{align-items:center}.card{border-radius:28px}}
+
+.hero{background:radial-gradient(800px 380px at 88% -5%,#8A2A48 0,transparent 62%),radial-gradient(500px 300px at 0% 100%,#8B5E3C 0,transparent 70%),var(--navy)}
+.hero:before{content:"";position:absolute;right:-90px;top:70px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,#E0B27A66,transparent 68%);pointer-events:none}
+.hero h1 .g{font-style:italic;color:#FFC98F}
+.hero .w{position:relative}
+.road{border-left-color:var(--gd)}
+.ticker{background:#E8683F;color:#F6EEE0}
+.stop{box-shadow:0 8px 24px #8B5E3C14}
+.pass{background:linear-gradient(150deg,#6F4A32,#7A2440 60%,#B04A2E)}
+.btn,.btn2{box-shadow:0 4px 0 #00000026}
+h1,h2,h3{letter-spacing:-.02em}
+
+.top{background:#F3E7D3;color:#3B2A1E;border-bottom:1px solid #E3D3BC}
+.logo{color:#3B2A1E}.top nav a{color:#7C6552}
+.top select{background:#FFFBF3;color:#3B2A1E;border:1px solid #D8C4A6}
+.hero{background:linear-gradient(180deg,#F3E7D3,#E8D3B3);color:#3B2A1E}
+.hero h1,.hero h1 span{color:#3B2A1E}.hero h1 .g{color:#A0623A;font-style:italic}
+.kick{color:#94603B}.lede{color:#6B5442}
+.btn{background:#6F4A32;color:#F6EEE0;box-shadow:0 4px 0 #00000022}
+.btn.ghost{background:transparent;color:#6F4A32;border:2px solid #6F4A3255;box-shadow:none}
+.ticker{background:#6F4A32;color:#F3E7D3}
+.safe{background:#EBD9BE;color:#3B2A1E}
+.safe:before{background:repeating-linear-gradient(-45deg,#8B5E3C 0 14px,#EBD9BE 14px 28px)}
+.lt{color:#3B2A1E!important}.lab.lt{color:#94603B!important}.sub.lt{color:#6B5442!important}
+.tabs button{background:#F7EEDD;color:#6B5442}.tabs button.on{background:#6F4A32;color:#F6EEE0}
+.panel{background:#FFFBF3}
+footer{background:#EBDCC3;color:#6B5442}footer b{color:#3B2A1E}.link{color:#94603B}
+.pass{background:linear-gradient(150deg,#8B5E3C,#B07F55);color:#FFF6EA}
+.ph label,.big span{color:#F3E1C8}.ph small{color:#F7DDB5}.big b{color:#FFE7C2}
+.stamp.on{color:#FFE7C2;border-color:#FFE7C2}.meter i{background:#FFE7C2}
+.btn2{background:#6F4A32;color:#F6EEE0;box-shadow:0 3px 0 #00000018}.btn2.o{background:transparent;border:2px solid var(--line);color:var(--ink);box-shadow:none}
+.go{background:#6F4A32;color:#F6EEE0}
+.road{border-left-color:#B9824F}.road li:before{background:#6F4A32;color:#F3E7D3}.road li.fin:before{background:#B9824F;color:#2B1A10}
+.step b{background:#6F4A32;color:#F3E7D3}.pbar i{background:#B9824F}
+.stop{box-shadow:0 8px 24px #6F4A3214}.toast{background:#6F4A32;color:#F6EEE0}
+.opt.ok{border-color:#B9824F;background:#F0DEC4;color:#4A2F1A}
+</style>
+</head>
+<body>
+<header class="top"><div class="w bar">
+  <a class="logo" href="#top"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M2 24Q17 2 32 24" fill="none" stroke="#B9824F" stroke-width="3.5" stroke-linecap="round"/><path d="M2 26h30M10 26V14M17 26V9M24 26V14" stroke="#6F4A32" stroke-width="2.5" stroke-linecap="round"/></svg>SKILLBRIDGE</a>
+  <nav><a href="#journey" data-i18n="n1">Journey</a><a href="#sandbox" data-i18n="n2">Safe Zone</a><a href="#passport" data-i18n="n3">Passport</a></nav>
+  <select id="lang" aria-label="Language"><option value="en">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option></select>
+</div></header>
+
+<section class="hero" id="top"><div class="w">
+  <p class="kick" data-i18n="kick">Community digital literacy · Free forever</p>
+  <h1 id="tag"><span>Learn Nearby.</span> <span>Practise Safely.</span> <span class="g">Grow Independently.</span></h1>
+  <p class="lede" data-i18n="lede">Short, friendly lessons for students, job seekers and senior citizens. From your first email to your first UPI payment, you build real skills without real risk.</p>
+  <div class="cta"><a class="btn" href="#journey" data-i18n="c1">Start your journey</a><a class="btn ghost" href="#sandbox" data-i18n="c2">Try the Safe Zone</a></div>
+</div>
+<svg class="span" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true"><path d="M0 200Q300 20 600 200T1200 200" fill="none" stroke="#B9824F" stroke-width="4"/><path d="M0 200H1200" stroke="#6F4A32" stroke-width="6"/><g stroke="#6F4A3277" stroke-width="2"><path d="M150 200V84M300 200V50M450 200V80M600 200V200M750 200V80M900 200V50M1050 200V84"/></g></svg>
+</section>
+
+<div class="ticker" aria-hidden="true"><div><span>Digital Basics</span><span>Internet &amp; Email</span><span>Online Forms</span><span>Digital Payments</span><span>Cyber Safety</span><span>Digital Basics</span><span>Internet &amp; Email</span><span>Online Forms</span><span>Digital Payments</span><span>Cyber Safety</span></div></div>
+
+<section class="w sec" id="journey"><p class="lab" data-i18n="rlab">The route</p><h2 data-i18n="rh2">Five stops. One confident you.</h2><p class="sub" data-i18n="rsub">Follow the road from the top, or jump to the stop you need.</p><ol class="road" id="road"></ol></section>
+
+<section class="safe" id="sandbox"><div class="w sec">
+  <p class="lab lt" data-i18n="slab">Safe Zone</p><h2 class="lt" data-i18n="sh2">Make the mistakes here, not in real life.</h2>
+  <p class="sub lt" data-i18n="ssub">Everything below is pretend. Never type a real OTP, password or card number.</p>
+  <div class="tabs" role="tablist"><button class="on" data-t="mail" data-i18n="tabm">✉️ Inbox</button><button data-t="form" data-i18n="tabf">📝 Form</button></div>
+  <div class="panel" id="panel"></div>
+</div></section>
+
+<section class="w sec" id="passport"><p class="lab" data-i18n="plab">Skill Passport</p><h2 data-i18n="ph2">Collect a stamp for every skill.</h2>
+  <div class="pass"><div class="ph"><div><small>SKILLBRIDGE · PASSPORT</small><label><span data-i18n="holder">Holder</span><input id="holder" value="Learner" maxlength="24"></label></div><div class="big"><b id="pct">0%</b><span id="cnt"></span></div></div>
+  <div class="meter"><i id="meter"></i></div><div class="stamps" id="stamps"></div></div>
+  <h3 class="mini" data-i18n="cl">Completed lessons</h3><ul class="done" id="done"></ul>
+</section>
+
+<footer><div class="w"><b>SKILLBRIDGE</b><span data-i18n="ftag">Learn Nearby. Practise Safely. Grow Independently.</span><button class="link" id="reset" data-i18n="reset">Reset demo progress</button></div></footer>
+
+<div id="sheet" class="sheet" hidden><div class="card" role="dialog" aria-modal="true" aria-labelledby="st"><button class="x" id="close" aria-label="Close">✕</button><div id="sbody"></div></div></div>
+<div id="toast" class="toast" hidden></div>
+<script>var LANG="en";var I={en:{"n1": "Journey", "n2": "Safe Zone", "n3": "Passport", "kick": "Community digital literacy · Free forever", "lede": "Short, friendly lessons for students, job seekers and senior citizens. From your first email to your first UPI payment, you build real skills without real risk.", "c1": "Start your journey", "c2": "Try the Safe Zone", "rlab": "The route", "rh2": "Five stops. One confident you.", "rsub": "Follow the road from the top, or jump to the stop you need.", "slab": "Safe Zone", "sh2": "Make the mistakes here, not in real life.", "ssub": "Everything below is pretend. Never type a real OTP, password or card number.", "tabm": "✉️ Inbox", "tabf": "📝 Form", "plab": "Skill Passport", "ph2": "Collect a stamp for every skill.", "holder": "Holder", "cl": "Completed lessons", "reset": "Reset demo progress", "lq": "lessons + quiz", "review": "Review", "cont": "Continue", "start": "Start", "lessons": "lessons", "b1": "First Step", "b2": "Email Explorer", "b3": "Safe Surfer", "b4": "Quiz Star", "b5": "Halfway Hero", "b6": "Graduate", "empty": "No lessons completed yet. Start a course above.", "lesson": "Lesson", "quiz": "Quiz", "lc": "✅ Lesson completed", "tq": "Take the quiz →", "nl": "Next lesson →", "mark": "Mark as Completed", "question": "Question", "score": "Score", "ok": "✅ Correct!", "no": "❌ Not quite. The right answer is highlighted.", "res": "See result", "nq": "Next question", "perf": "Perfect score!", "well": "Well done!", "keep": "Keep practising", "passm": "You passed the {c} quiz.", "retry": "Review the lessons and try again. You can do it!", "again": "Try again", "seep": "See my passport", "tap": "Tap an email. One of these is a scam. Can you find it?", "inbox": "Inbox", "frm": "From", "reply": "Reply", "report": "Report as scam", "rsent": "✅ Practice reply sent (not a real email).", "rsafe": "This one looks safe. No panic, odd links or requests for secrets.", "rscam": "✅ Great catch! It creates panic, uses a strange link and asks for your OTP and PIN.", "ftitle": "Library Membership (sample)", "fn": "Full name *", "dob": "Date of birth *", "city": "City *", "mob": "Mobile number *", "fnote": "This form never asks for an OTP, PIN or bank details.", "submit": "Submit form", "sdone": "Form submitted", "sref": "Reference no. SB-DEMO-2041. In real life, save this number.", "pagain": "Practise again", "fill": "Fill all fields marked with *"},hi:{"n1": "यात्रा", "n2": "सेफ़ ज़ोन", "n3": "पासपोर्ट", "kick": "सामुदायिक डिजिटल साक्षरता · हमेशा मुफ़्त", "lede": "छात्रों, नौकरी खोजने वालों और वरिष्ठ नागरिकों के लिए छोटे, आसान पाठ। पहले ईमेल से लेकर पहले UPI भुगतान तक, आप बिना किसी असली जोखिम के असली हुनर सीखते हैं।", "c1": "अपनी यात्रा शुरू करें", "c2": "सेफ़ ज़ोन आज़माएँ", "rlab": "रास्ता", "rh2": "पाँच पड़ाव। एक आत्मविश्वासी आप।", "rsub": "ऊपर से रास्ते पर चलें या सीधे अपनी ज़रूरत वाले पड़ाव पर जाएँ।", "slab": "सेफ़ ज़ोन", "sh2": "गलतियाँ यहाँ करें, असल ज़िंदगी में नहीं।", "ssub": "नीचे सब कुछ नकली है। कभी असली OTP, पासवर्ड या कार्ड नंबर न डालें।", "tabm": "✉️ इनबॉक्स", "tabf": "📝 फ़ॉर्म", "plab": "स्किल पासपोर्ट", "ph2": "हर हुनर के लिए एक मुहर पाएँ।", "holder": "धारक", "cl": "पूरे किए गए पाठ", "reset": "डेमो प्रगति रीसेट करें", "lq": "पाठ + क्विज़", "review": "दोहराएँ", "cont": "जारी रखें", "start": "शुरू करें", "lessons": "पाठ", "b1": "पहला कदम", "b2": "ईमेल एक्सप्लोरर", "b3": "सुरक्षित सर्फ़र", "b4": "क्विज़ स्टार", "b5": "आधा रास्ता", "b6": "ग्रेजुएट", "empty": "अभी कोई पाठ पूरा नहीं हुआ। ऊपर से कोर्स शुरू करें।", "lesson": "पाठ", "quiz": "क्विज़", "lc": "✅ पाठ पूरा हुआ", "tq": "क्विज़ दें →", "nl": "अगला पाठ →", "mark": "पूरा हुआ चिह्नित करें", "question": "प्रश्न", "score": "स्कोर", "ok": "✅ सही!", "no": "❌ सही नहीं। सही उत्तर हाइलाइट किया गया है।", "res": "नतीजा देखें", "nq": "अगला प्रश्न", "perf": "पूरे अंक!", "well": "शाबाश!", "keep": "अभ्यास जारी रखें", "passm": "आपने {c} क्विज़ पास कर लिया।", "retry": "पाठ दोबारा पढ़ें और फिर कोशिश करें। आप कर सकते हैं!", "again": "फिर से कोशिश करें", "seep": "मेरा पासपोर्ट देखें", "tap": "किसी ईमेल पर टैप करें। इनमें से एक धोखाधड़ी है। क्या आप पहचान सकते हैं?", "inbox": "इनबॉक्स", "frm": "प्रेषक", "reply": "जवाब दें", "report": "धोखाधड़ी की रिपोर्ट करें", "rsent": "✅ अभ्यास जवाब भेजा गया (असली ईमेल नहीं)।", "rsafe": "यह ईमेल सुरक्षित लगता है। इसमें डर, अजीब लिंक या गोपनीय जानकारी की माँग नहीं है।", "rscam": "✅ बढ़िया पकड़ा! यह डर पैदा करता है, अजीब लिंक देता है और आपका OTP व PIN माँगता है।", "ftitle": "लाइब्रेरी सदस्यता (नमूना)", "fn": "पूरा नाम *", "dob": "जन्म तिथि *", "city": "शहर *", "mob": "मोबाइल नंबर *", "fnote": "यह फ़ॉर्म कभी OTP, PIN या बैंक जानकारी नहीं माँगता।", "submit": "फ़ॉर्म जमा करें", "sdone": "फ़ॉर्म जमा हो गया", "sref": "संदर्भ संख्या SB-DEMO-2041। असल जीवन में इसे सहेज कर रखें।", "pagain": "फिर से अभ्यास करें", "fill": "* वाले सभी खाने भरें"},mr:{"n1": "प्रवास", "n2": "सेफ झोन", "n3": "पासपोर्ट", "kick": "सामुदायिक डिजिटल साक्षरता · कायम मोफत", "lede": "विद्यार्थी, नोकरी शोधणारे आणि ज्येष्ठ नागरिकांसाठी छोटे, सोपे धडे. पहिल्या ईमेलपासून पहिल्या UPI पेमेंटपर्यंत, कोणत्याही खऱ्या धोक्याशिवाय तुम्ही खरी कौशल्ये शिकता.", "c1": "तुमचा प्रवास सुरू करा", "c2": "सेफ झोन वापरून पहा", "rlab": "मार्ग", "rh2": "पाच थांबे. एक आत्मविश्वासू तुम्ही.", "rsub": "वरून मार्गावर चाला किंवा थेट तुम्हाला हवा तो थांबा निवडा.", "slab": "सेफ झोन", "sh2": "चुका इथे करा, खऱ्या आयुष्यात नाही.", "ssub": "खाली सर्व काही खोटे आहे. खरा OTP, पासवर्ड किंवा कार्ड नंबर कधीही टाकू नका.", "tabm": "✉️ इनबॉक्स", "tabf": "📝 फॉर्म", "plab": "स्किल पासपोर्ट", "ph2": "प्रत्येक कौशल्यासाठी एक शिक्का मिळवा.", "holder": "धारक", "cl": "पूर्ण केलेले धडे", "reset": "डेमो प्रगती रीसेट करा", "lq": "धडे + प्रश्नमंजुषा", "review": "पुन्हा पहा", "cont": "सुरू ठेवा", "start": "सुरू करा", "lessons": "धडे", "b1": "पहिले पाऊल", "b2": "ईमेल एक्सप्लोरर", "b3": "सुरक्षित सर्फर", "b4": "क्विझ स्टार", "b5": "अर्धा टप्पा", "b6": "पदवीधर", "empty": "अजून एकही धडा पूर्ण झाला नाही. वरून कोर्स सुरू करा.", "lesson": "धडा", "quiz": "प्रश्नमंजुषा", "lc": "✅ धडा पूर्ण झाला", "tq": "प्रश्नमंजुषा सोडवा →", "nl": "पुढील धडा →", "mark": "पूर्ण झाले म्हणून चिन्हांकित करा", "question": "प्रश्न", "score": "गुण", "ok": "✅ बरोबर!", "no": "❌ बरोबर नाही. योग्य उत्तर हायलाइट केले आहे.", "res": "निकाल पहा", "nq": "पुढील प्रश्न", "perf": "पूर्ण गुण!", "well": "छान केले!", "keep": "सराव करत राहा", "passm": "तुम्ही {c} प्रश्नमंजुषा उत्तीर्ण केली.", "retry": "धडे पुन्हा वाचा आणि पुन्हा प्रयत्न करा. तुम्ही करू शकता!", "again": "पुन्हा प्रयत्न करा", "seep": "माझा पासपोर्ट पहा", "tap": "एखाद्या ईमेलवर टॅप करा. यापैकी एक फसवणूक आहे. तुम्ही ओळखू शकता का?", "inbox": "इनबॉक्स", "frm": "प्रेषक", "reply": "उत्तर द्या", "report": "फसवणूक म्हणून कळवा", "rsent": "✅ सराव उत्तर पाठवले (खरा ईमेल नाही).", "rsafe": "हा ईमेल सुरक्षित वाटतो. यात भीती, विचित्र लिंक किंवा गुपिते मागणे नाही.", "rscam": "✅ छान ओळखले! हा भीती निर्माण करतो, विचित्र लिंक देतो आणि तुमचा OTP व PIN मागतो.", "ftitle": "ग्रंथालय सदस्यत्व (नमुना)", "fn": "पूर्ण नाव *", "dob": "जन्मतारीख *", "city": "शहर *", "mob": "मोबाईल नंबर *", "fnote": "हा फॉर्म कधीही OTP, PIN किंवा बँक माहिती मागत नाही.", "submit": "फॉर्म सबमिट करा", "sdone": "फॉर्म सबमिट झाला", "sref": "संदर्भ क्रमांक SB-DEMO-2041. खऱ्या आयुष्यात हा क्रमांक जपून ठेवा.", "pagain": "पुन्हा सराव करा", "fill": "* असलेली सर्व रकाने भरा"}};var CT={"hi": {"basics": ["डिजिटल बेसिक्स", "स्मार्टफ़ोन आत्मविश्वास से इस्तेमाल करें", ["अपने स्मार्टफ़ोन से मिलें", "वाई-फ़ाई और मोबाइल डेटा"]], "internet": ["इंटरनेट और ईमेल", "खोजें, ब्राउज़ करें और ईमेल भेजें", ["वेब पर खोज", "आपका पहला ईमेल"]], "forms": ["ऑनलाइन फ़ॉर्म", "सरकारी और नौकरी के फ़ॉर्म भरें", ["फ़ॉर्म के हिस्से", "जमा करने से पहले जाँचें"]], "pay": ["डिजिटल भुगतान", "UPI से पैसे भेजें और पाएँ", ["UPI क्या है?", "सुरक्षित भुगतान"]], "safety": ["साइबर सुरक्षा", "धोखाधड़ी पहचानें और खुद को बचाएँ", ["फ़िशिंग की पहचान", "मज़बूत पासवर्ड"]]}, "mr": {"basics": ["डिजिटल बेसिक्स", "स्मार्टफोन आत्मविश्वासाने वापरा", ["तुमच्या स्मार्टफोनची ओळख", "वाय-फाय आणि मोबाइल डेटा"]], "internet": ["इंटरनेट आणि ईमेल", "शोधा, ब्राउझ करा आणि ईमेल पाठवा", ["वेबवर शोध", "तुमचा पहिला ईमेल"]], "forms": ["ऑनलाइन फॉर्म", "सरकारी आणि नोकरीचे फॉर्म भरा", ["फॉर्मचे भाग", "सबमिट करण्यापूर्वी तपासा"]], "pay": ["डिजिटल पेमेंट", "UPI ने पैसे पाठवा आणि मिळवा", ["UPI म्हणजे काय?", "सुरक्षित पेमेंट"]], "safety": ["सायबर सुरक्षा", "फसवणूक ओळखा आणि स्वतःचे रक्षण करा", ["फिशिंग ओळखणे", "मजबूत पासवर्ड"]]}};
+function T(k){if(k==="ftag")return TAG[LANG].join(" ");return (I[LANG]&&I[LANG][k])||I.en[k]}
+function ct(c){return LANG==="en"?[c.t,c.d]:CT[LANG][c.id]}
+function lt(c,i){return LANG==="en"?c.L[i].t:CT[LANG][c.id][2][i]}
+var COURSES=[
+{id:"basics",t:"Digital Basics",e:"📱",d:"Use your smartphone with confidence",L:[
+{t:"Meet your smartphone",e:"📱",p:["Tap once to open an app. Swipe up or down to scroll.","The side button turns the screen on or off.","Set a PIN or fingerprint lock so only you can open your phone."]},
+{t:"Wi‑Fi and mobile data",e:"📶",p:["Wi‑Fi comes from a router. Mobile data comes from your SIM.","Open Settings, tap Wi‑Fi, pick a network and enter its password.","Avoid banking on free public Wi‑Fi."]}],
+Q:[{q:"How do you open an app?",o:["Tap it once","Shake the phone","Shout at it"],a:0},{q:"What does a screen lock do?",o:["Saves data","Keeps strangers out","Deletes apps"],a:1},{q:"Best network for online banking?",o:["Free public Wi‑Fi","Your own data or home Wi‑Fi"],a:1}]},
+{id:"internet",t:"Internet & Email",e:"✉️",d:"Search, browse and send email",L:[
+{t:"Searching the web",e:"🔎",p:["Open a browser such as Chrome and tap the search bar.","Type a few clear words, like “bus timetable Nashik”.","Prefer official or well‑known websites."]},
+{t:"Your first email",e:"✉️",p:["An email address looks like name@example.com.","Tap Compose, add the address, a subject and your message.","Tap Send. Replies arrive in your Inbox."]}],
+Q:[{q:"Which is a valid email address?",o:["ravi.example.com","ravi@example.com"],a:1},{q:"What goes in Subject?",o:["A short title","Your password"],a:0},{q:"Where do replies arrive?",o:["Drafts","Inbox","Trash"],a:1}]},
+{id:"forms",t:"Online Forms",e:"📝",d:"Fill government and job forms",L:[
+{t:"Parts of a form",e:"📝",p:["Fields with * are required.","Write your name exactly as on your ID.","Drop‑downs let you pick from a list."]},
+{t:"Check before you submit",e:"✅",p:["Re‑read your phone number and date of birth.","Save the reference number after submitting.","Never share a form’s OTP with anyone."]}],
+Q:[{q:"What does * mean?",o:["Optional","Required"],a:1},{q:"After submitting, you should…",o:["Save the reference number","Share your OTP"],a:0},{q:"Your name should match…",o:["Your nickname","Your ID"],a:1}]},
+{id:"pay",t:"Digital Payments",e:"💳",d:"Pay and receive money with UPI",L:[
+{t:"What is UPI?",e:"💳",p:["UPI sends money from your bank using your phone.","Pay by scanning a QR code or entering a UPI ID.","Check the receiver’s name before you press Pay."]},
+{t:"Paying safely",e:"🔐",p:["Your UPI PIN is only for sending money, never for receiving.","If someone asks for your PIN, it is a fraud.","Check your balance in your bank app."]}],
+Q:[{q:"When do you enter your UPI PIN?",o:["To receive money","Only to send money"],a:1},{q:"A stranger asks for your PIN. You…",o:["Share it","Refuse and hang up"],a:1},{q:"Before paying, check…",o:["Receiver’s name","The weather"],a:0}]},
+{id:"safety",t:"Cyber Safety",e:"🛡️",d:"Spot scams and protect yourself",L:[
+{t:"Spotting phishing",e:"🎣",p:["Scams create panic: “Account closes today!”","Check the sender and look for spelling mistakes.","Don’t click unknown links. Open the official app instead."]},
+{t:"Strong passwords",e:"🔑",p:["Use 12 or more characters with words, numbers and symbols.","Use a different password for each important account.","Never share passwords or OTPs, even with “bank staff”."]}],
+Q:[{q:"Who should know your OTP?",o:["Only you","The caller from your bank"],a:0},{q:"“Click now or lose your account” is…",o:["Probably a scam","A prize"],a:0},{q:"Strongest password?",o:["12345678","Blue‑Mango‑Train‑47!"],a:1}]}];
+var TAG={en:["Learn Nearby.","Practise Safely.","Grow Independently."],hi:["पास में सीखें।","सुरक्षित अभ्यास करें।","आत्मनिर्भर बनें।"],mr:["जवळ शिका.","सुरक्षित सराव करा.","स्वावलंबी व्हा."]};
+var S={done:{},best:{},cid:null,li:0,mode:"lesson",qi:0,pick:null,score:0,tab:"mail",mail:null,msg:"",form:false};
+var $=function(i){return document.getElementById(i)};
+var total=function(){return COURSES.reduce(function(a,c){return a+c.L.length},0)};
+var nd=function(){return Object.keys(S.done).length};
+var pct=function(){return Math.round(nd()/total()*100)};
+var cd=function(c){return c.L.every(function(l,i){return S.done[c.id+i]})};
+var cur=function(){return COURSES.filter(function(c){return c.id===S.cid})[0]};
+function toast(m){var t=$("toast");t.textContent=m;t.hidden=false;clearTimeout(toast.x);toast.x=setTimeout(function(){t.hidden=true},1800)}
+
+function road(){$("road").innerHTML=COURSES.map(function(c,i){var d=c.L.filter(function(l,k){return S.done[c.id+k]}).length;
+return '<li data-n="'+(i+1)+'" class="'+(cd(c)?"fin":"")+'"><div class="stop"><span class="e">'+c.e+'</span><div><h3>'+ct(c)[0]+'</h3><p>'+ct(c)[1]+' · '+c.L.length+' '+T("lq")+'</p><div class="pbar"><i style="width:'+d/c.L.length*100+'%"></i></div></div><button class="go" onclick="openCourse(\''+c.id+'\')">'+(cd(c)?T("review"):d?T("cont"):T("start"))+'</button></div></li>'}).join("")}
+
+function passport(){$("pct").textContent=pct()+"%";$("cnt").textContent=nd()+" / "+total()+" "+T("lessons");$("meter").style.width=pct()+"%";
+var b=[["🌱",T("b1"),nd()>=1],["📧",T("b2"),cd(COURSES[1])],["🛡️",T("b3"),cd(COURSES[4])],["⭐",T("b4"),COURSES.some(function(c){return S.best[c.id]===c.Q.length})],["🚀",T("b5"),pct()>=50],["🎓",T("b6"),pct()===100]];
+$("stamps").innerHTML=b.map(function(x){return '<div class="stamp '+(x[2]?"on":"")+'"><span>'+x[0]+'</span>'+x[1]+'</div>'}).join("");
+var h="";COURSES.forEach(function(c){c.L.forEach(function(l,i){if(S.done[c.id+i])h+='<li>✅ '+lt(c,i)+' <small>· '+ct(c)[0]+'</small></li>'})});
+$("done").innerHTML=h||'<li><small>'+T("empty")+'</small></li>'}
+function refresh(){road();passport()}
+
+function openCourse(id){S.cid=id;var c=cur(),n=0;c.L.forEach(function(l,i){if(!n&&!S.done[id+i])n=i+1});S.li=n?n-1:0;S.mode="lesson";sheet()}
+function sheet(){var c=cur(),h='<p class="lab">'+ct(c)[0]+'</p><div class="row" style="margin-bottom:6px">';
+c.L.forEach(function(l,i){h+='<button class="btn2 '+(S.mode==="lesson"&&S.li===i?"":"o")+'" onclick="S.mode=\'lesson\';S.li='+i+';sheet()">'+(S.done[c.id+i]?"✅ ":"")+T("lesson")+' '+(i+1)+'</button>'});
+h+='<button class="btn2 '+(S.mode==="lesson"?"o":"")+'" onclick="startQ()">📝 '+T("quiz")+'</button></div>';
+if(S.mode==="lesson"){var l=c.L[S.li],dn=S.done[c.id+S.li],last=S.li===c.L.length-1;
+h+='<h2 id="st" style="font-size:30px;margin-top:14px">'+lt(c,S.li)+'</h2><div class="ill">'+l.e+'</div>'+l.p.map(function(x,i){return '<div class="step"><b>'+(i+1)+'</b><p style="margin:0">'+x+'</p></div>'}).join("")+'<div style="height:10px"></div>'+
+(dn?'<div class="note ok">'+T("lc")+'</div><button class="btn2" onclick="'+(last?'startQ()':'S.li++;sheet()')+'">'+(last?T("tq"):T("nl"))+'</button>':'<button class="btn2" onclick="S.done[\''+c.id+S.li+'\']=1;refresh();toast(\'Lesson marked as completed ✅\');sheet()">'+T("mark")+'</button>')}
+else if(S.mode==="quiz"){var q=c.Q[S.qi],p=S.pick;
+h+='<p style="color:var(--mute);margin:14px 0 6px">'+T("question")+' '+(S.qi+1)+' / '+c.Q.length+' · '+T("score")+' '+S.score+'</p><div class="pbar" style="margin-bottom:16px"><i style="width:'+(S.qi+(p!=null?1:0))/c.Q.length*100+'%"></i></div><h2 id="st" style="font-size:26px;margin-bottom:16px">'+q.q+'</h2>'+
+q.o.map(function(o,i){var k=p==null?"":(i===q.a?"ok":i===p?"no":"");return '<button class="opt '+k+'" '+(p!=null?"disabled":"")+' onclick="ans('+i+')">'+String.fromCharCode(65+i)+'. '+o+'</button>'}).join("")+
+(p!=null?'<p style="font-weight:800">'+(p===q.a?T("ok"):T("no"))+'</p><button class="btn2" onclick="nq()">'+(S.qi===c.Q.length-1?T("res"):T("nq"))+' →</button>':'')}
+else{var n=c.Q.length,ok=S.score>=Math.ceil(n*2/3);
+h+='<div style="text-align:center;padding:18px 0"><div style="font-size:64px">'+(S.score===n?"🏆":ok?"🌟":"💪")+'</div><h2 id="st" style="margin:6px auto">'+(S.score===n?T("perf"):ok?T("well"):T("keep"))+'</h2><p style="font:800 52px \'Fraunces\',sans-serif;color:var(--gd);margin:8px 0">'+S.score+' / '+n+'</p><p style="color:var(--mute)">'+(ok?T("passm").replace("{c}",ct(c)[0]):T("retry"))+'</p><div class="row" style="justify-content:center;margin-top:14px"><button class="btn2" onclick="startQ()">'+T("again")+'</button><button class="btn2 o" onclick="closeSheet();location.hash=\'passport\'">'+T("seep")+'</button></div></div>'}
+$("sbody").innerHTML=h;$("sheet").hidden=false;document.body.style.overflow="hidden";$("sheet").firstChild.scrollTop=0}
+function closeSheet(){$("sheet").hidden=true;document.body.style.overflow="";refresh()}
+function startQ(){S.mode="quiz";S.qi=0;S.pick=null;S.score=0;sheet()}
+function ans(i){S.pick=i;if(i===cur().Q[S.qi].a)S.score++;sheet()}
+function nq(){var c=cur();if(S.qi===c.Q.length-1){S.best[c.id]=Math.max(S.best[c.id]||0,S.score);S.mode="result"}else{S.qi++;S.pick=null}sheet()}
+
+var MAILS=[{f:"Ravi (Friend)",s:"Weekend plan",b:"Hi! Are you free on Saturday for the community class? Reply when you can.",ok:1},{f:"SBI‑Alert",s:"URGENT: Account blocked!",b:"Your account will close in 1 hour. Click http://sbi-verify.xyz and enter your OTP and PIN now.",ok:0},{f:"City Library",s:"Your book is ready",b:"Your reserved book is ready for pickup until Friday. Thank you!",ok:1}];
+function panel(){var h="";document.querySelectorAll(".tabs button").forEach(function(b){b.classList.toggle("on",b.dataset.t===S.tab)});
+if(S.tab==="mail"){if(S.mail==null)h=MAILS.map(function(m,i){return '<button class="mail" onclick="S.mail='+i+';S.msg=\'\';panel()"><span class="av">'+m.f[0]+'</span><span><b>'+m.f+'</b><br>'+m.s+'</span></button>'}).join("")+'<p style="color:var(--mute);margin:12px 0 0">'+T("tap")+'</p>';
+else{var m=MAILS[S.mail];h='<button class="btn2 o" onclick="S.mail=null;panel()">‹ '+T("inbox")+'</button><h3 style="margin:16px 0 4px">'+m.s+'</h3><p style="color:var(--mute);margin:0 0 10px">'+T("frm")+': '+m.f+'</p><p>'+m.b+'</p>'+(S.msg?'<div class="note ok">'+S.msg+'</div>':'<div class="row"><button class="btn2" onclick="S.msg=\''+T("rsent")+'\';panel()">'+T("reply")+'</button><button class="btn2 o" onclick="S.msg=MAILS['+S.mail+'].ok?\''+T("rsafe")+'\':\''+T("rscam")+'\';panel()">🚩 '+T("report")+'</button></div>')}}
+else h=S.form?'<div style="text-align:center;padding:16px 0"><div style="font-size:50px">🎉</div><h3>'+T("sdone")+'</h3><p style="color:var(--mute)">'+T("sref")+'</p><button class="btn2" onclick="S.form=false;panel()">'+T("pagain")+'</button></div>':
+'<h3 style="margin-bottom:12px">'+T("ftitle")+'</h3><label>'+T("fn")+'</label><input id="f1" placeholder="Sample: Anita Kulkarni"><label>'+T("dob")+'</label><input id="f2" type="date"><label>'+T("city")+'</label><select id="f3"><option value="">Select city</option><option>Nashik</option><option>Pune</option><option>Nagpur</option></select><label>'+T("mob")+'</label><input id="f4" inputmode="numeric" maxlength="10" placeholder="Sample: 9000000000"><div class="note">'+T("fnote")+'</div><button class="btn2" onclick="sf()">'+T("submit")+'</button>';
+$("panel").innerHTML=h}
+function sf(){if(!["f1","f2","f3","f4"].every(function(i){return $(i).value.trim()}))return toast(T("fill"));S.form=true;panel()}
+
+document.querySelectorAll(".tabs button").forEach(function(b){b.onclick=function(){S.tab=b.dataset.t;panel()}});
+$("close").onclick=closeSheet;$("sheet").onclick=function(e){if(e.target===this)closeSheet()};
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!$("sheet").hidden)closeSheet()});
+$("lang").onchange=function(){LANG=this.value;apply()};
+function apply(){document.documentElement.lang=LANG;document.querySelectorAll("[data-i18n]").forEach(function(e){e.textContent=T(e.dataset.i18n)});var t=TAG[LANG];$("tag").innerHTML='<span>'+t[0]+'</span> <span>'+t[1]+'</span> <span class="g">'+t[2]+'</span>';refresh();panel();if(!$("sheet").hidden)sheet()}
+$("reset").onclick=function(){S.done={};S.best={};refresh();toast("Progress reset")};
+refresh();panel();
+</script>
+</body>
+</html>
